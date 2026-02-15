@@ -4,7 +4,7 @@ const keep_alive = require('./keep_alive.js')
 
 var username = process.env.username;
 var password = process.env.password;
-var shared_secret = process.env.shared;
+var shared_secret = 'RqMBFf7BMVcthtGcJ0cshuAa2wk=';
 
 var games = [730, 578080, 359550, 244210, 10];  // Enter here AppIDs of the needed games
 var status = 1;  // 1 - online, 7 - invisible
